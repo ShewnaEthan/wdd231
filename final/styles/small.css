@@ -36,6 +36,85 @@ nav ul li a {
     text-decoration: none;
 }
 
+h1 {
+    text-align: center;
+    margin: 1rem;
+}
+
+#bookcase {
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.card {
+    display: grid;
+    padding: 1rem;
+    margin: 1rem;
+    border: 1px solid var(--carbon-black);
+    border-radius: 1rem;
+    box-shadow: 0 1px 3px var(--baltic-blue);
+}
+
+.card h2, #book-details h3 {
+    text-align: center;
+}
+
+.card p{
+    margin: .5rem;
+}
+
+.availible,
+.checked-out {
+    color: var(--mint-cream);
+    padding: .3rem;
+    border-radius: .5rem;
+    text-align: center;
+    align-self: center;
+    box-shadow: 0 1px 3px var(--carbon-black);
+}
+
+.availible {
+    background-color: var(--baltic-blue);
+}
+
+.checked-out {
+    background-color: var(--ruby-red);
+}
+
+#book-details {
+    margin: 1rem;
+    padding: 1rem;
+    justify-self: center;
+    align-self: center;
+    align-items: center;
+    border: none;
+    box-shadow: 0 1px 3px var(--baltic-blue);
+    border-radius: .3rem;
+}
+
+#book-details p {
+    margin: 1rem;
+}
+
+strong {
+    font-weight: bolder;
+}
+
+.close-modal {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    border: none;
+    padding: .5rem;
+    font-size: larger;
+    background-color: none;
+    cursor: pointer;
+}
+
+
 footer {
     background-color: var(--light-gold);
+    padding: 1rem;
+    text-align: center;
 }

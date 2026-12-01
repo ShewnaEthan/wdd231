@@ -11,4 +11,8 @@
     .hamburger {
         display: none;
     }
+
+    /* #bookcase {
+        grid-template-columns: 1fr 1fr;
+    } */
 }

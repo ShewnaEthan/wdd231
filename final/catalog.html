@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scott Library Catalog | wdd231 Final Project</title>
+    <title>Magic Library Catalog | wdd231 Final Project</title>
     <meta name="author" content="Ethan Bayer">
     <meta name="description"
-        content="Home page for Scott library. See upcoming events, and discover random books to see if one interests you.">
+        content="Catalog page for Magic library. View the catalog of books we have here at the magic library. You can easliy see if a book is currently availble or not">
     <link rel="icon" href="images/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/medium.css">
     <link rel="stylesheet" href="styles/large.css">
+    <script type="module" src="scripts/catalog.mjs"></script>
     <script defer src="scripts/getdates.js"></script>
 </head>
 
@@ -22,7 +23,7 @@
     <header>
         <div class="title">
             <img src="#" alt="Stack of books">
-            <span>Scott Library</span>
+            <span>Magic Library</span>
             <button class="hamburger"></button>
         </div>
         <nav>
@@ -34,10 +35,11 @@
         </nav>
     </header>
     <main>
-        <h1>Scott Library Catalog</h1>
+        <h1>Magic Library Catalog</h1>
         <div id="bookcase">
 
         </div>
+        <dialog id="book-details"><button class="close-modal">X</button></dialog>
     </main>
     <footer>
         <p>Ethan Bayer</p>
