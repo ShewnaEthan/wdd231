@@ -1,0 +1,368 @@
+{
+    "books": [
+        {
+            "title": "Dinosaurs Before Dark",
+            "author": "Mary Pope Osborne",
+            "published": "1992",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "1"
+
+            },
+            "available": true,
+            "description": "Jack and Annie discover the tree house and, using the magical books there, unwittingly travel back to the late Cretaceous period.",
+            "pages": "68",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Night of the Ninjas",
+            "author": "Mary Pope Osborne",
+            "published": "1995",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "5"
+
+            },
+            "available": true,
+            "description": "Morgan le Fay is under a spell, and Jack and Annie must find four magical objects to reverse it with help from a mouse named Peanut. In ancient Japan, they encounter ninjas and samurai",
+            "pages": "68",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Sunset of the Sabertooth",
+            "author": "Mary Pope Osborne",
+            "published": "1996",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "7"
+
+            },
+            "available": true,
+            "description": "In the last ice age, Jack and Annie encounter Cro-Magnons, woolly mammoths, and a saber-toothed cat while searching for the third object, a mammoth bone flute.",
+            "pages": "68",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Midnight on the Moon",
+            "author": "Mary Pope Osborne",
+            "published": "1996",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "8"
+
+            },
+            "available": false,
+            "description": "Thirty-five years into the future (2031), Jack and Annie travel to a moon base on the moon to look for the fourth object, a moon rock, or so they think.",
+            "pages": "70",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Dolphins at Daybreak",
+            "author": "Mary Pope Osborne",
+            "published": "1997",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "9"
+
+            },
+            "available": true,
+            "description": "Jack and Annie have to solve four ancient riddles, the first of which is at the Pacific Ocean with bottlenose dolphins.",
+            "pages": "67",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Lions at Lunchtime",
+            "author": "Mary Pope Osborne",
+            "published": "1998",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "11"
+
+            },
+            "available": true,
+            "description": "At the African Savannah, Jack and Annie set out to solve the third riddle.",
+            "pages": "70",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Polar Bears Past Bedtime",
+            "author": "Mary Pope Osborne",
+            "published": "1998",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "12"
+
+            },
+            "available": false,
+            "description": "At the North Pole, Jack and Annie meet an Inuk and solve the fourth and final riddle, as well as an extra riddle.",
+            "pages": "71",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Vacation Under the Valcano",
+            "author": "Mary Pope Osborne",
+            "published": "1998",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "13"
+
+            },
+            "available": true,
+            "description": "Now Master Librarians, Jack and Annie travel to Pompeii on the eve of the eruption of Mount Vesuvius to save a lost story for Morgan.",
+            "pages": "74",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Day of the Dragon King",
+            "author": "Mary Pope Osborne",
+            "published": "1998",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "14"
+
+            },
+            "available": true,
+            "description": "Jack and Annie travel to China 2,000 years in the past, when it was ruled by the Dragon King, Emperor Qin. Their mission is to save a story from the book burning Qin ordered.",
+            "pages": "68",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "viking Ships At Sunruse",
+            "author": "Mary Pope Osborne",
+            "published": "1998",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "15"
+
+            },
+            "available": true,
+            "description": "In medieval Ireland, Jack and Annie encounter Vikings raiding a village of monks where one was writing a lost story of a sea serpent named Sarph.",
+            "pages": "71",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Hour of the Olympics",
+            "author": "Mary Pope Osborne",
+            "published": "1998",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "16"
+
+            },
+            "available": true,
+            "description": " In Ancient Greece, Jack and Annie witness the first Olympic games. At the end, Morgan revealed that every lost story they saved, including Pegasus, are in the stars.",
+            "pages": "70",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Tonight on the Titanic",
+            "author": "Mary Pope Osborne",
+            "published": "1999",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "17"
+
+            },
+            "available": false,
+            "description": "Jack and Annie are assisted by the dog Teddy, whom they must find gifts for so that he can become human again. They travel back to 1912 on the RMS Titanic during its fateful voyage.",
+            "pages": "71",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Buffalo Before Breakfast",
+            "author": "Mary Pope Osborne",
+            "published": "1999",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "18"
+
+            },
+            "available": false,
+            "description": "In the American Old West, Jack and Annie encounter a Lakota boy on the Great Plains.",
+            "pages": "72",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Tigers At Twilight",
+            "author": "Mary Pope Osborne",
+            "published": "1999",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "19"
+
+            },
+            "available": true,
+            "description": "Jack and Annie explore the Indian jungle and save a tiger from a steel trap.",
+            "pages": "72",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Dingoes at Dinnertime",
+            "author": "Mary Pope Osborne",
+            "published": "2000",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "20"
+
+            },
+            "available": false,
+            "description": "Jack and Annie explore the Australian Outback to find the gift from a kangaroo, and along the way help a joey and a koala escape a wildfire. After they receive the final gift and return home, Morgan removes the spell on Teddy, who is revealed to be a young magician who accidentally turned himself into a dog after casting a spell.",
+            "pages": "72",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Civil War On Sunday",
+            "author": "Mary Pope Osborne",
+            "published": "2000",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "21"
+
+            },
+            "available": true,
+            "description": "Camelot is in trouble, so Morgan had Jack and Annie to bring four pieces of writing for her library. During the American Civil War, they encounter Clara Barton.",
+            "pages": "73",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Revolutionary War On Wednesday",
+            "author": "Mary Pope Osborne",
+            "published": "2000",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "22"
+
+            },
+            "available": true,
+            "description": "During the American Revolution, Jack and Annie cross the Delaware River with George Washington.",
+            "pages": "71",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Twister On Tuesday",
+            "author": "Mary Pope Osborne",
+            "published": "2001",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "23"
+
+            },
+            "available": false,
+            "description": "In the 1870s, Jack and Annie encounter a pioneer settlement on the Midwestern prairie and must save a teacher and kids before a tornado hits.",
+            "pages": "70",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Earthquake in the Early Morning",
+            "author": "Mary Pope Osborne",
+            "published": "2001",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "24"
+
+            },
+            "available": true,
+            "description": "In 1906, Jack and Annie experience the San Francisco earthquake. They use what they have learned to inspire King Arthur to battle Mordred; later books show he survived and won the battle.",
+            "pages": "72",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Stage Fright on a Summer Night",
+            "author": "Mary Pope Osborne",
+            "published": "2002",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "25"
+
+            },
+            "available": true,
+            "description": "Morgan tells Jack and Annie that they are ready to learn magic themselves. In Elizabethan England, the two meet William Shakespeare.",
+            "pages": "70",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Good Morning, Gorillas",
+            "author": "Mary Pope Osborne",
+            "published": "2002",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "26"
+
+            },
+            "available": false,
+            "description": "In the Congo rainforest, Jack and Annie encounter gorillas.",
+            "pages": "71",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Thanksgiving on Thursday",
+            "author": "Mary Pope Osborne",
+            "published": "2002",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "27"
+
+            },
+            "available": true,
+            "description": "In Plymouth in 1621, Jack and Annie share the first Thanksgiving with the Pilgrims and Wampanoag Indians.",
+            "pages": "73",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "High Tide in Hawaii",
+            "author": "Mary Pope Osborne",
+            "published": "2003",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "28"
+
+            },
+            "available": true,
+            "description": "In Hawaii, Jack and Annie make two friends and almost get caught in a tsunami.",
+            "pages": "73",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Haunted Castle on Hallows Eve",
+            "author": "Mary Pope Osborne",
+            "published": "2003",
+            "series": {
+                "name": "Magic Tree House Merlin Missions",
+                "bookNum" : "1"
+
+            },
+            "available": false,
+            "description": "On Halloween, Merlin tasks Jack, Annie, and Teddy with restoring order to a duke's castle on the outskirts of Camelot.",
+            "pages": "109",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Summer of the Sea Serpent",
+            "author": "Mary Pope Osborne",
+            "published": "2004",
+            "series": {
+                "name": "Magic Tree House Merlin Missions",
+                "bookNum" : "3"
+
+            },
+            "available": false,
+            "description": "On the Summer solstice, Merlin tasks Jack and Annie with retrieving the Sword of Light for Camelot",
+            "pages": "107",
+            "genre": "Children's historical fantasy"
+        },
+        {
+            "title": "Night of the Ninth Dragon",
+            "author": "Mary Pope Osborne",
+            "published": "2016",
+            "series": {
+                "name": "Magic Tree House Merlin Missions",
+                "bookNum" : "27"
+
+            },
+            "available": true,
+            "description": "Jack and Annie must help save Merlin, Morgan, Teddy, and Kathleen, who are trapped in Avalon, and King Arthur, who has been injured, when invaders threaten Camelot.",
+            "pages": "121",
+            "genre": "Children's historical fantasy"
+        }
+    ]
+}
