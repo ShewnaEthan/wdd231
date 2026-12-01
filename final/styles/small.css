@@ -3,7 +3,9 @@
     font-optical-sizing: auto;
     font-weight: 500;
     font-style: normal;
-    margin: 1.5rem 1rem;
+
+    margin: 0;
+    padding: 0;
 
     /* Colors :O */
     --carbon-black: #1e2019;
@@ -16,49 +18,24 @@
     color: var(--carbon-black);
 }
 
-i {
-    font-style: italic;
-}
-
-h2 {
-    margin-top: 3rem;
-}
-
-li span {
-    padding: .2rem;
-    border-radius: .5rem;
-    border: solid black 3px;
-    margin: .2rem;
-}
-
-li {
-    margin: 2rem;
-}
-
-.carbon-black {
-    background-color: var(--carbon-black);
-    color: var(--mint-cream);
-    border: solid var(--tuscan-sun) 3px;
-}
-
-.baltic-blue {
-    background-color: var(--baltic-blue);
-    color: var(--mint-cream);
-}
-
-.ruby-red {
-    background-color: var(--ruby-red);
-    color: var(--mint-cream);
-}
-
-.light-gold {
+header {
+    display: grid;
     background-color: var(--light-gold);
+    padding: 1rem;
 }
 
-.tuscan-sun {
-    background-color: var(--tuscan-sun);
+nav ul {
+    display: grid;
 }
 
-.mint-cream {
-    background-color: var(--mint-cream);
+nav ul li {
+    display: block;
+}
+
+nav ul li a {
+    text-decoration: none;
+}
+
+footer {
+    background-color: var(--light-gold);
 }

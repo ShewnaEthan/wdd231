@@ -1,0 +1,14 @@
+@media only screen and (min-width: 600px) {
+    header {
+        grid-template-columns: 1fr 2fr;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .hamburger {
+        display: none;
+    }
+}
