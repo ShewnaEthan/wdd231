@@ -37,7 +37,11 @@ function makeBookCard(books) {
         author.innerHTML = `<strong>Author:</strong> ${book.author}`
         published.innerHTML = `<strong>Published:</strong> ${book.published}`
         series.innerHTML = `<strong>Series:</strong> ${book.series.name} Book #${book.series.bookNum}`
-        if (book.available) {
+        if (book.available == "else") {
+            available.innerHTML = `Available Elsewhere`
+            available.classList.add("elsewhere")
+        }
+        else if (book.available) {
             available.innerHTML = `Available`
             available.classList.add("availible")
         }
@@ -76,10 +80,14 @@ function displayBookDetails(book) {
 
     title.innerHTML = book.title
     author.innerHTML = `<strong>Author:</strong> ${book.author}`
-        published.innerHTML = `<strong>Published:</strong> ${book.published}`
-        series.innerHTML = `<strong>Series:</strong> ${book.series.name} Book #${book.series.bookNum}`
+    published.innerHTML = `<strong>Published:</strong> ${book.published}`
+    series.innerHTML = `<strong>Series:</strong> ${book.series.name} Book #${book.series.bookNum}`
     pages.innerHTML = `<strong>Pages:</strong> ${book.pages}`
-    if (book.available) {
+    if (book.available == "else") {
+        available.innerHTML = `Available Elsewhere`
+        available.classList.add("elsewhere")
+    }
+    else if (book.available) {
         available.innerHTML = `Available`
         available.classList.add("availible")
     }

@@ -3,16 +3,21 @@
         grid-template-columns: 1fr 2fr;
     }
 
+    nav {
+        display: grid;
+    }
+
     nav ul {
         display: flex;
         justify-content: space-around;
+        align-self: center;
     }
 
     .hamburger {
         display: none;
     }
 
-    /* #bookcase {
-        grid-template-columns: 1fr 1fr;
-    } */
+    .title{
+        justify-content: start;
+    }
 }

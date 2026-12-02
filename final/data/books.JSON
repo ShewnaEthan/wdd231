@@ -15,6 +15,20 @@
             "genre": "Children's historical fantasy"
         },
         {
+            "title": "The Knight at Dawn",
+            "author": "Mary Pope Osborne",
+            "published": "1993",
+            "series": {
+                "name": "Magic Tree House",
+                "bookNum" : "2"
+
+            },
+            "available": "else",
+            "description": "In medieval England during the Middle Ages, Jack and Annie explore a castle and meet a knight.",
+            "pages": "68",
+            "genre": "Children's historical fantasy"
+        },
+        {
             "title": "Night of the Ninjas",
             "author": "Mary Pope Osborne",
             "published": "1995",

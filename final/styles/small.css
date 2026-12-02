@@ -18,6 +18,16 @@
     color: var(--carbon-black);
 }
 
+.title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.title p{
+    text-align: center;
+    margin: 1rem;
+}
+
 header {
     display: grid;
     background-color: var(--light-gold);
@@ -29,11 +39,31 @@ nav ul {
 }
 
 nav ul li {
+    background-color: var(--tuscan-sun);
     display: block;
+    padding: .5rem;
+    border-radius: .3rem;
+    border: solid 2px var(--carbon-black);
+    box-shadow: 1px 2px 2px var(--mint-cream);
+}
+
+nav ul li:hover {
+    background-color: var(--carbon-black);
+    color: var(--mint-cream);
+    box-shadow: 0 0 20px var(--baltic-blue);
 }
 
 nav ul li a {
     text-decoration: none;
+    color: currentColor;
+}
+
+.current::before {
+    content: "> ";
+}
+
+.current::after {
+    content: " <";
 }
 
 h1 {
@@ -54,6 +84,7 @@ h1 {
     border: 1px solid var(--carbon-black);
     border-radius: 1rem;
     box-shadow: 0 1px 3px var(--baltic-blue);
+    cursor: pointer;
 }
 
 .card h2, #book-details h3 {
@@ -65,7 +96,8 @@ h1 {
 }
 
 .availible,
-.checked-out {
+.checked-out,
+.elsewhere {
     color: var(--mint-cream);
     padding: .3rem;
     border-radius: .5rem;
@@ -82,6 +114,11 @@ h1 {
     background-color: var(--ruby-red);
 }
 
+.elsewhere {
+    background-color: var(--tuscan-sun);
+    color: var(--carbon-black);
+}
+
 #book-details {
     margin: 1rem;
     padding: 1rem;
@@ -91,6 +128,7 @@ h1 {
     border: none;
     box-shadow: 0 1px 3px var(--baltic-blue);
     border-radius: .3rem;
+    max-width: 500px;
 }
 
 #book-details p {
