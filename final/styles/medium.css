@@ -21,7 +21,22 @@
         display: none;
     }
 
-    .title{
+    .title {
         justify-content: start;
+    }
+
+    .home-content {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .news {
+        border-left: var(--bord);
+        border-top: none;
+    }
+
+    .hero-text h2,
+    .hero-text p,
+    .hero-text a {
+        font-size: larger;
     }
 }

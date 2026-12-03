@@ -16,14 +16,16 @@
     --mint-cream: #f0f7f4;
 
     color: var(--carbon-black);
+    --bord: 1px solid var(--carbon-black);
 }
 
-.title{
+.title {
     display: flex;
     align-items: center;
     justify-content: center;
 }
-.title p{
+
+.title p {
     text-align: center;
     margin: 1rem;
 }
@@ -103,7 +105,8 @@ nav ul li a {
     content: "X";
 }
 
-h1 {
+h1,
+.news-events {
     text-align: center;
     margin: 1rem;
 }
@@ -136,18 +139,17 @@ h1 {
 .hero-text h2,
 .hero-text p,
 .hero-text a {
-    color: var(--baltic-blue);
-    /* text-shadow: 1px 1px 2px var(--mint-cream); */
+    color: var(--tuscan-sun);
+    text-shadow: 1px 1px 1px var(--carbon-black),
+        -1px -1px 1px var(--carbon-black),
+        1px -1px 1px var(--carbon-black),
+        -1px 1px 1px var(--carbon-black);
     width: 85%;
     text-align: center;
-}
-
-.shadow {
-    color: var(--mint-cream);
-}
-
-.shadow strong {
-    color: var(--mint-cream);
+    font-size: medium;
+    width: fit-content;
+    padding: .3rem;
+    margin: .5rem;
 }
 
 #bookcase {
@@ -160,17 +162,18 @@ h1 {
     display: grid;
     padding: 1rem;
     margin: 1rem;
-    border: 1px solid var(--carbon-black);
+    border: var(--bord);
     border-radius: 1rem;
     box-shadow: 0 1px 3px var(--baltic-blue);
     cursor: pointer;
 }
 
-.card h2, #book-details h3 {
+.card h2,
+#book-details h3 {
     text-align: center;
 }
 
-.card p{
+.card p {
     margin: .5rem;
 }
 
@@ -215,7 +218,7 @@ h1 {
 }
 
 strong {
-    font-weight: bolder;
+    font-weight: bold;
 }
 
 .close-modal {
@@ -227,6 +230,43 @@ strong {
     font-size: larger;
     background-color: none;
     cursor: pointer;
+}
+
+.home-content {
+    display: grid;
+    margin: 1.5rem;
+    border: var(--bord);
+    border-radius: .2rem;
+    box-shadow: 0 1px 3px var(--baltic-blue);
+}
+
+.event-1 {
+    border-bottom: var(--bord);
+}
+
+.event-1,
+.event-2 {
+    padding: 1rem;
+}
+
+.event-1 p,
+.event-2 p,
+.news p {
+    padding: .5rem;
+}
+
+.event-1 h3,
+.event-2 h3,
+.news h3 {
+    border-bottom: var(--bord);
+    max-width: fit-content;
+    padding-right: .3rem;
+    padding-left: .3rem;
+}
+
+.news {
+    padding: .5rem;
+    border-top: var(--bord);
 }
 
 
