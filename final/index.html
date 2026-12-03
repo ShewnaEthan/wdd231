@@ -16,12 +16,13 @@
     <link rel="stylesheet" href="styles/medium.css">
     <link rel="stylesheet" href="styles/large.css">
     <script defer src="scripts/getdates.js"></script>
+    <script defer src="scripts/menu.js"></script>
 </head>
 
 <body>
     <header>
         <div class="title">
-            <img src="#" alt="Stack of books">
+            <img src="images/books-icon.svg" alt="Stack of books">
             <span>Magic Library</span>
             <button id="hamburger"></button>
         </div>
@@ -37,7 +38,25 @@
         <h1>Magic Library Home Page</h1>
         <div class="hero">
             <img src="images/library-hero.webp" alt="Big bookshelf in a Modern library">
+            <div class="hero-text shadow">
+                <h2><strong>Welcome To the Library!</strong></h2>
+                <p><strong>Sign up for a library card to start checking out books today!</strong></p>
+                <a href="sign-up.html"><strong>Sign Up</strong></a>
+            </div>
+            <div class="hero-text">
+                <h2>Welcome To the Library!</h2>
+                <p>Sign up for a library card to start checking out books today!</p>
+                <a href="sign-up.html">Sign Up</a>
+            </div>
+            
         </div>
+
+        <h2>News and Events</h2>
+        <div class="home-content">
+            <section class="current-events"></section>
+            <section class="news"></section>
+        </div>
+        <div id="bookcase"></div>
     </main>
     <footer>
         <p>Ethan Bayer</p>

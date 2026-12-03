@@ -34,6 +34,15 @@ header {
     padding: 1rem;
 }
 
+nav {
+    display: none;
+}
+
+nav.show {
+    display: block;
+    margin-top: .3rem;
+}
+
 nav ul {
     display: grid;
 }
@@ -45,6 +54,7 @@ nav ul li {
     border-radius: .3rem;
     border: solid 2px var(--carbon-black);
     box-shadow: 1px 2px 2px var(--mint-cream);
+    margin: .3rem;
 }
 
 nav ul li:hover {
@@ -56,6 +66,7 @@ nav ul li:hover {
 nav ul li a {
     text-decoration: none;
     color: currentColor;
+    
 }
 
 .current::before {
@@ -66,9 +77,68 @@ nav ul li a {
     content: " <";
 }
 
+#hamburger {
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    padding: .6rem;
+    cursor: pointer;
+}
+
+#hamburger::before {
+    content: "\2630";
+}
+
+#hamburger.show::before {
+    content: "X";
+}
+
 h1 {
     text-align: center;
     margin: 1rem;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero img {
+    display: block;
+    width: 85%;
+    height: auto;
+    justify-self: center;
+    max-width: 1000px;
+}
+
+.hero-text {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 0;
+    left: 0;
+    justify-content: space-between;
+    align-items: center;
+    height: 90%;
+    width: 95%;
+    margin: 1rem;
+}
+
+.hero-text h2,
+.hero-text p,
+.hero-text a {
+    color: var(--baltic-blue);
+    /* text-shadow: 1px 1px 2px var(--mint-cream); */
+    width: 85%;
+    text-align: center;
+}
+
+.shadow {
+    font-size: 700;
+    color: var(--mint-cream);
+}
+
+.shadow strong {
+    color: var(--mint-cream);
 }
 
 #bookcase {
