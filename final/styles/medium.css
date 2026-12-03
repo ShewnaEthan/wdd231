@@ -13,6 +13,10 @@
         align-self: center;
     }
 
+    nav ul li a {
+        width: fit-content;
+    }
+
     #hamburger {
         display: none;
     }

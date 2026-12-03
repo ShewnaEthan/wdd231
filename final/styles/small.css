@@ -49,12 +49,14 @@ nav ul {
 
 nav ul li {
     background-color: var(--tuscan-sun);
-    display: block;
+    display: block flex;
     padding: .5rem;
     border-radius: .3rem;
     border: solid 2px var(--carbon-black);
     box-shadow: 1px 2px 2px var(--mint-cream);
     margin: .3rem;
+    cursor: pointer;
+    justify-content: center;
 }
 
 nav ul li:hover {
@@ -64,25 +66,33 @@ nav ul li:hover {
 }
 
 nav ul li a {
+    text-align: center;
     text-decoration: none;
     color: currentColor;
-    
+    justify-self: center;
+    width: 100%;
+}
+
+.current {
+    color: var(--ruby-red);
 }
 
 .current::before {
-    content: "> ";
+    content: "-";
 }
 
 .current::after {
-    content: " <";
+    content: "-";
 }
 
 #hamburger {
     position: absolute;
     top: 20px;
-    right: 10px;
+    right: 20px;
     padding: .6rem;
     cursor: pointer;
+    font-weight: bold;
+    background-color: var(--tuscan-sun);
 }
 
 #hamburger::before {
@@ -133,7 +143,6 @@ h1 {
 }
 
 .shadow {
-    font-size: 700;
     color: var(--mint-cream);
 }
 
