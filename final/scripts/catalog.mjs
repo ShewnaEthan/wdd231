@@ -4,7 +4,7 @@ getBookData()
 
 async function getBookData() {
     try {
-        const response = await fetch("../final/data/books.json")
+        const response = await fetch("./data/books.json")
         if (!response.ok) {
             throw new Error(`Data fetch failed with status ${response.status}`)
         }
