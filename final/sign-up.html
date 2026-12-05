@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Magic Library Home Page | wdd231 Final Project</title>
+    <title>Magic Library Sign Up | wdd231 Final Project</title>
     <meta name="author" content="Ethan Bayer">
     <meta name="description"
         content="Sign up page for the magic library. Sign up for a library card to join the library community and start checking out books">
@@ -36,7 +36,21 @@
     </header>
     <main>
         <h1>Magic Library Sign Up Page</h1>
-        
+        <form class="sign-up" method="get" action="thankyou.html">
+            <p class="disclaimer">Only residences of Frog Creek are elliglible for library cards.</p>
+            <label for="fname">First Name:<input type="text" id="fname" title="fname" name="fname"
+                    autocomplete="given-name" placeholder="Scott" required></label>
+            <label for="lname">Last Name:<input type="text" id="lname" title="lname" name="lname"
+                    autocomplete="family-name" placeholder="Carson" required></label>
+            <label for="email">Email:<input type="email" id="email" title="email" name="email" autocomplete="email"
+                    placeholder="example@magic.com" required></label>
+            <label for="phone">Phone Number:<input type="tel" id="phone" title="phone" name="phone"
+                    autocomplete="mobile" placeholder="111-222-3333" required></label>
+            <label for="address">Address:<input type="text" id="address" title="fname" name="address"
+                    autocomplete="address-line1" placeholder="123 Annie Road" required></label>
+
+            <label for="submit"><input type="submit" id="submit" value="Get My Library Card"></label>
+        </form>
     </main>
     <footer>
         <p>Ethan Bayer</p>
